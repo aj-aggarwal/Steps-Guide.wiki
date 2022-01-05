@@ -21,5 +21,11 @@
 
 * Click on Security group link
 ![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19568772-4e1df22f27565a869eb942a95ba70f11.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T074756Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=0e6fe3f636a3dce96515fccdc387eb705f18e144f6db3378a1af6f96aab117d0)
+
 * Edit inbound rules
 ![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19568831-eac3c4481f26ed17661940d4b8431536.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T074912Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=ee3b28cb0b5da4b06cb4806f724196c6d557aee43eb42a8d2f7f15ab23c66ee4)
+
+* Add new rules like this screenshot and save the rules:
+![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19569379-ae98a6604b44b929f920e36010c8f068.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T075419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=7325d19b03cbf8324f9d23badbeb1186e09a7ae9f932f85a74cea398ae7a6e4b)
+
+* Now EC2 instance is ready and is accessible from public IP.

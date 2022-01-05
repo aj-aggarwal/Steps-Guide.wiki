@@ -32,6 +32,7 @@
 ## Connect to EC2 instance from Local machine using SSH (Ubuntu):
 
 * Run this command on terminal to connect to ec2 instance. In this command replace "your-key-pairs.pem" with the file name you downloaded while instance creation. And replace "publicIpv4DNS" with your instance public IPv4 DNS.
+
 `ssh -i your-key-pairs.pem ubuntu@publicIpv4DNS`
 
 * Here is the screenshot for command run on my local:

@@ -28,3 +28,13 @@
 ![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19569379-ae98a6604b44b929f920e36010c8f068.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T075419Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=7325d19b03cbf8324f9d23badbeb1186e09a7ae9f932f85a74cea398ae7a6e4b)
 
 * Now EC2 instance is ready and is accessible from public IP.
+
+## Connect to EC2 instance from Local machine using SSH (Ubuntu):
+
+* Run this command on terminal to connect to ec2 instance. In this command replace "your-key-pairs.pem" with the file name you downloaded while instance creation. And replace "publicIpv4DNS" with your instance public IPv4 DNS.
+`ssh -i your-key-pairs.pem ubuntu@publicIpv4DNS`
+
+* Here is the screenshot for command run on my local:
+![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19570152-fd4a746b7595918cee9699126ded4bc1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T080719Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=09593f5430bd1ae44098e1115a5d507584b23f5200f6083bd96df11b543d66c9)
+
+* Now you are connected to the EC2 instance on your local.

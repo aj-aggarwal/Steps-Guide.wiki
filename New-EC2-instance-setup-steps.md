@@ -1,5 +1,4 @@
-# Follow the steps to create a new EC2 instance and project setup:
-## 1 Create EC2 Instance:
+## EC2 Instance setup steps:
 * Login to AWS console
 * Go to EC2 dashboard and select the "Launch instance" option
 ![](https://awesomescreenshot.s3.amazonaws.com/image/1260979/19567250-20c4edcc166a89bed07c42a74b8108d1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAJSCJQ2NM3XLFPVKA%2F20220105%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220105T072504Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&X-Amz-Signature=9746d2830f904b94f7ff29b0418be328b8df9567521bddb2eedc36cdb4a8c256)

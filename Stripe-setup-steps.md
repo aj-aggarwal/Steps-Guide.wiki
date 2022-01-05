@@ -11,3 +11,5 @@ STRIPE_SECRET=
 
 * Fetch plans from Stripe to Local using the seeder
 > - php artisan db:seed --class="SubscriptionPlansSeeder"
+
+* Also make sure to enable customer portal in the stripe for payment checkouts.
